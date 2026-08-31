@@ -1,0 +1,57 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="mixedblessings"
+version="${mod_version}"
+displayName="Not Mine Legacy: Mixed Blessings"
+authors="${mod_authors}"
+description='''Not Mine Legacy: Mixed Blessings — Temog-pack-specific enchantments and status effects: the Masquerade and Vertigo effect stacks (potions, brewing, swirl particles, client illusions) and the Masquerade Aspect weapon enchantment.'''
+
+[[dependencies.mixedblessings]]
+modId="forge"
+mandatory=true
+versionRange="${forge_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mixedblessings]]
+modId="minecraft"
+mandatory=true
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mixedblessings]]
+modId="notminelegacy"
+mandatory=true
+versionRange="[${mod_version},)"
+ordering="AFTER"
+side="BOTH"
+
+# Optional. MasqueradeVariantProjector caches ModList.get().isLoaded("buildingbridges")
+# (client/masquerade/MasqueradeVariantProjector.java:56) and, only when true, routes appearance
+# projection for the render-swap standin through the classload-isolated
+# compat/BuildingBridgesVariantCompat.java. Client-only: this is pure render-time code (the
+# Masquerade illusion standin), never touched server-side.
+[[dependencies.mixedblessings]]
+modId="buildingbridges"
+mandatory=false
+versionRange="[${mod_version},)"
+ordering="AFTER"
+side="CLIENT"
+
+# Optional. MasqueradeAnimationProjector's CitadelAnimationResetter checks
+# ModList.get().isLoaded("citadel") (client/masquerade/MasqueradeAnimationProjector.java:219)
+# before reflectively pinning Citadel IAnimatedEntity standins to NO_ANIMATION. Client-only for
+# the same reason as buildingbridges above — this is the same render-swap standin projector.
+[[dependencies.mixedblessings]]
+modId="citadel"
+mandatory=false
+versionRange="[0,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[mixins]]
+config="mixedblessings.mixins.json"

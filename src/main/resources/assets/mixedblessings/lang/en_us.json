@@ -1,0 +1,17 @@
+{
+  "enchantment.mixedblessings.masquerade_aspect": "Masquerade Aspect",
+
+  "effect.mixedblessings.masquerade": "Masquerade",
+  "effect.mixedblessings.vertigo": "Vertigo",
+  "effect.mixedblessings.immobilized": "Immobilized",
+  "effect.mixedblessings.heightened_senses": "Heightened Senses",
+
+  "item.minecraft.potion.effect.masquerade": "Potion of Masquerade",
+  "item.minecraft.splash_potion.effect.masquerade": "Splash Potion of Masquerade",
+  "item.minecraft.lingering_potion.effect.masquerade": "Lingering Potion of Masquerade",
+  "item.minecraft.tipped_arrow.effect.masquerade": "Arrow of Masquerade",
+  "item.minecraft.potion.effect.vertigo": "Potion of Vertigo",
+  "item.minecraft.splash_potion.effect.vertigo": "Splash Potion of Vertigo",
+  "item.minecraft.lingering_potion.effect.vertigo": "Lingering Potion of Vertigo",
+  "item.minecraft.tipped_arrow.effect.vertigo": "Arrow of Vertigo"
+}
