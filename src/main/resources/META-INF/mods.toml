@@ -9,6 +9,9 @@ displayName="Not Mine Legacy: Mixed Blessings"
 authors="${mod_authors}"
 description='''Not Mine Legacy: Mixed Blessings — Temog-pack-specific enchantments and status effects: the Masquerade and Vertigo effect stacks (potions, brewing, swirl particles, client illusions) and the Masquerade Aspect weapon enchantment.'''
 
+[modproperties.mixedblessings]
+nmlBuiltAgainst="1.1.0"
+
 [[dependencies.mixedblessings]]
 modId="forge"
 mandatory=true
@@ -26,7 +29,7 @@ side="BOTH"
 [[dependencies.mixedblessings]]
 modId="notminelegacy"
 mandatory=true
-versionRange="[${mod_version},)"
+versionRange="[1.0.0,)"
 ordering="AFTER"
 side="BOTH"
 

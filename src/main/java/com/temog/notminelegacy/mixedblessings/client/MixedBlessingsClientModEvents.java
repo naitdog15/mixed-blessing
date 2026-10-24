@@ -7,7 +7,9 @@ import com.temog.notminelegacy.mixedblessings.client.particle.MindSwirlParticle;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsParticles;
 
 import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.client.event.RegisterGuiOverlaysEvent;
 import net.minecraftforge.client.event.RegisterParticleProvidersEvent;
+import net.minecraftforge.client.gui.overlay.VanillaGuiOverlay;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
@@ -21,5 +23,10 @@ public final class MixedBlessingsClientModEvents {
         event.registerSpriteSet(MixedBlessingsParticles.VERTIGO_SWIRL.get(), MindSwirlParticle.Provider::new);
         event.registerSpriteSet(MixedBlessingsParticles.GLITCH_FLECK.get(), GlitchFleckParticle.Provider::new);
         event.registerSpriteSet(MixedBlessingsParticles.GLITCH_BAR.get(), GlitchBarParticle.Provider::new);
+    }
+
+    @SubscribeEvent
+    public static void onRegisterGuiOverlays(RegisterGuiOverlaysEvent event) {
+        event.registerAbove(VanillaGuiOverlay.PLAYER_HEALTH.id(), "bleeding_wound", new BleedingHudOverlay());
     }
 }

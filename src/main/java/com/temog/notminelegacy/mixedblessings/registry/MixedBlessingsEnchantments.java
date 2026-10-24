@@ -1,6 +1,7 @@
 package com.temog.notminelegacy.mixedblessings.registry;
 
 import com.temog.notminelegacy.mixedblessings.MixedBlessings;
+import com.temog.notminelegacy.mixedblessings.enchantment.LacerationEnchantment;
 import com.temog.notminelegacy.mixedblessings.enchantment.MasqueradeAspectEnchantment;
 
 import net.minecraft.world.item.enchantment.Enchantment;
@@ -21,6 +22,10 @@ public final class MixedBlessingsEnchantments {
      */
     public static final RegistryObject<MasqueradeAspectEnchantment> MASQUERADE_ASPECT =
         ENCHANTMENTS.register("masquerade_aspect", MasqueradeAspectEnchantment::new);
+
+    /** Laceration: Sharpness-applicable weapon enchantment that can open a Bleeding wound. */
+    public static final RegistryObject<LacerationEnchantment> LACERATION =
+        ENCHANTMENTS.register("laceration", LacerationEnchantment::new);
 
     public static void register(IEventBus modEventBus) {
         ENCHANTMENTS.register(modEventBus);

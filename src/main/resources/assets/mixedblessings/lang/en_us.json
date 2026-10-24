@@ -1,10 +1,12 @@
 {
   "enchantment.mixedblessings.masquerade_aspect": "Masquerade Aspect",
+  "enchantment.mixedblessings.laceration": "Laceration",
 
   "effect.mixedblessings.masquerade": "Masquerade",
   "effect.mixedblessings.vertigo": "Vertigo",
   "effect.mixedblessings.immobilized": "Immobilized",
   "effect.mixedblessings.heightened_senses": "Heightened Senses",
+  "effect.mixedblessings.bleeding": "Bleeding",
 
   "item.minecraft.potion.effect.masquerade": "Potion of Masquerade",
   "item.minecraft.splash_potion.effect.masquerade": "Splash Potion of Masquerade",

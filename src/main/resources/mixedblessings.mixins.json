@@ -12,6 +12,7 @@
     "common.NearestAttackableTargetGoalAccessor"
   ],
   "client": [
+    "client.BleedingHeartMixin",
     "client.MinecraftGlowingMixin",
     "client.MasqueradeDispatchSwapMixin",
     "client.MasqueradeModelPartJitterMixin",

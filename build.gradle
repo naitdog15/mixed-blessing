@@ -190,11 +190,11 @@ dependencies {
     // ForgeGradle.
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
-    // MixinExtras — bundled with Forge 47.4 at runtime, but needed at compile time for
-    // @ModifyReturnValue etc. NO jarJar wiring: the shipped module jars never bundled it (the
-    // monorepo's jarJar tasks were all disabled), and Forge provides it. Adding jarJar here would
-    // change packaging away from the golden reference for no runtime gain.
+    // Annotation processing uses the common API. The Forge dev launch also needs the Forge
+    // runtime mod: Forge 47.4.10 does not supply it, and current BB mixins use @WrapOperation.
+    // Keep this on the development runtime classpath without embedding it in the shipped jar.
     compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:0.3.5"))
+    runtimeOnly "io.github.llamalad7:mixinextras-forge:0.5.4"
 
     // --- Third-party compat jars (see DEV_JARS.md). Compile-only, remapped by fg.deobf from the
     // literal file in run/mods_raw. Every one of these is gated at runtime by a ModList check or a

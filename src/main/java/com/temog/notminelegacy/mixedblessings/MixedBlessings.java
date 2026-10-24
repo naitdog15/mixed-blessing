@@ -1,6 +1,7 @@
 package com.temog.notminelegacy.mixedblessings;
 
 import com.mojang.logging.LogUtils;
+import com.temog.notminelegacy.mixedblessings.network.BleedingNetwork;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsBrewing;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsEffects;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsEnchantments;
@@ -38,6 +39,8 @@ public class MixedBlessings {
         MixedBlessingsPotions.register(modEventBus);
         MixedBlessingsParticles.register(modEventBus);
         modEventBus.addListener(MixedBlessingsBrewing::registerBrewingRecipes);
+
+        BleedingNetwork.register();
 
         LOGGER.info("[MixedBlessings] Initialized — pack enchantments and status effects active");
     }
