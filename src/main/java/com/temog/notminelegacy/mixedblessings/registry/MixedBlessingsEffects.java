@@ -2,6 +2,7 @@ package com.temog.notminelegacy.mixedblessings.registry;
 
 import com.temog.notminelegacy.mixedblessings.MixedBlessings;
 import com.temog.notminelegacy.mixedblessings.effect.BleedingEffect;
+import com.temog.notminelegacy.mixedblessings.effect.FreezingEffect;
 import com.temog.notminelegacy.mixedblessings.effect.HeightenedSensesEffect;
 import com.temog.notminelegacy.mixedblessings.effect.ImmobilizedEffect;
 import com.temog.notminelegacy.mixedblessings.effect.MasqueradeEffect;
@@ -32,6 +33,9 @@ public final class MixedBlessingsEffects {
 
     public static final RegistryObject<MobEffect> BLEEDING =
             MOB_EFFECTS.register("bleeding", BleedingEffect::new);
+
+    public static final RegistryObject<MobEffect> FREEZING =
+            MOB_EFFECTS.register("freezing", FreezingEffect::new);
 
     public static void register(IEventBus eventBus) {
         MOB_EFFECTS.register(eventBus);

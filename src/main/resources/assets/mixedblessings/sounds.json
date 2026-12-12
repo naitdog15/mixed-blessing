@@ -1,0 +1,8 @@
+{
+  "effect.freezing": {
+    "subtitle": "subtitles.mixedblessings.effect.freezing",
+    "sounds": [
+      { "name": "mixedblessings:effect/freezing" }
+    ]
+  }
+}

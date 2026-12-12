@@ -29,9 +29,15 @@ public final class MixedBlessingsBrewing {
                     Ingredient.of(Items.CHORUS_FRUIT),
                     PotionUtils.setPotion(new ItemStack(Items.POTION), MixedBlessingsPotions.VERTIGO.get()));
 
+            BrewingRecipeRegistry.addRecipe(
+                    StrictNBTIngredient.of(PotionUtils.setPotion(new ItemStack(Items.POTION), Potions.AWKWARD)),
+                    Ingredient.of(Items.PACKED_ICE),
+                    PotionUtils.setPotion(new ItemStack(Items.POTION), MixedBlessingsPotions.FREEZING.get()));
+
             for (Item container : POTION_CONTAINERS) {
                 addRedstoneExtension(container, MixedBlessingsPotions.MASQUERADE.get(), MixedBlessingsPotions.LONG_MASQUERADE.get());
                 addRedstoneExtension(container, MixedBlessingsPotions.VERTIGO.get(), MixedBlessingsPotions.LONG_VERTIGO.get());
+                addRedstoneExtension(container, MixedBlessingsPotions.FREEZING.get(), MixedBlessingsPotions.LONG_FREEZING.get());
             }
         });
     }

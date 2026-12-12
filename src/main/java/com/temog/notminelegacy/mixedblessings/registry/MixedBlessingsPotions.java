@@ -31,6 +31,14 @@ public final class MixedBlessingsPotions {
             POTIONS.register("long_vertigo", () -> new Potion("vertigo",
                     new MobEffectInstance(MixedBlessingsEffects.VERTIGO.get(), 2400, 0, false, false, true)));
 
+    public static final RegistryObject<Potion> FREEZING =
+            POTIONS.register("freezing", () -> new Potion("freezing",
+                    new MobEffectInstance(MixedBlessingsEffects.FREEZING.get(), 900, 0, false, false, true)));
+
+    public static final RegistryObject<Potion> LONG_FREEZING =
+            POTIONS.register("long_freezing", () -> new Potion("freezing",
+                    new MobEffectInstance(MixedBlessingsEffects.FREEZING.get(), 1800, 0, false, false, true)));
+
     public static void register(IEventBus bus) {
         POTIONS.register(bus);
     }

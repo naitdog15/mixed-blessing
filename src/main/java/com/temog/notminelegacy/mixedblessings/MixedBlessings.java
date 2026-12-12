@@ -6,6 +6,7 @@ import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsBrewing;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsEffects;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsEnchantments;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsParticles;
+import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsSounds;
 import com.temog.notminelegacy.mixedblessings.registry.MixedBlessingsPotions;
 
 import net.minecraftforge.eventbus.api.IEventBus;
@@ -38,6 +39,7 @@ public class MixedBlessings {
         MixedBlessingsEnchantments.register(modEventBus);
         MixedBlessingsPotions.register(modEventBus);
         MixedBlessingsParticles.register(modEventBus);
+        MixedBlessingsSounds.register(modEventBus);
         modEventBus.addListener(MixedBlessingsBrewing::registerBrewingRecipes);
 
         BleedingNetwork.register();

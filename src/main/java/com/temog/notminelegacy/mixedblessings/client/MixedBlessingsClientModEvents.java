@@ -1,6 +1,7 @@
 package com.temog.notminelegacy.mixedblessings.client;
 
 import com.temog.notminelegacy.mixedblessings.MixedBlessings;
+import com.temog.notminelegacy.mixedblessings.client.particle.FreezingParticle;
 import com.temog.notminelegacy.mixedblessings.client.particle.GlitchBarParticle;
 import com.temog.notminelegacy.mixedblessings.client.particle.GlitchFleckParticle;
 import com.temog.notminelegacy.mixedblessings.client.particle.MindSwirlParticle;
@@ -21,6 +22,7 @@ public final class MixedBlessingsClientModEvents {
     public static void onRegisterParticleProviders(RegisterParticleProvidersEvent event) {
         event.registerSpriteSet(MixedBlessingsParticles.MASQUERADE_SWIRL.get(), MindSwirlParticle.Provider::new);
         event.registerSpriteSet(MixedBlessingsParticles.VERTIGO_SWIRL.get(), MindSwirlParticle.Provider::new);
+        event.registerSpriteSet(MixedBlessingsParticles.FREEZING.get(), FreezingParticle.Provider::new);
         event.registerSpriteSet(MixedBlessingsParticles.GLITCH_FLECK.get(), GlitchFleckParticle.Provider::new);
         event.registerSpriteSet(MixedBlessingsParticles.GLITCH_BAR.get(), GlitchBarParticle.Provider::new);
     }

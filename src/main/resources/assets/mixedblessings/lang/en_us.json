@@ -7,6 +7,7 @@
   "effect.mixedblessings.immobilized": "Immobilized",
   "effect.mixedblessings.heightened_senses": "Heightened Senses",
   "effect.mixedblessings.bleeding": "Bleeding",
+  "effect.mixedblessings.freezing": "Freezing",
 
   "item.minecraft.potion.effect.masquerade": "Potion of Masquerade",
   "item.minecraft.splash_potion.effect.masquerade": "Splash Potion of Masquerade",
@@ -15,5 +16,10 @@
   "item.minecraft.potion.effect.vertigo": "Potion of Vertigo",
   "item.minecraft.splash_potion.effect.vertigo": "Splash Potion of Vertigo",
   "item.minecraft.lingering_potion.effect.vertigo": "Lingering Potion of Vertigo",
-  "item.minecraft.tipped_arrow.effect.vertigo": "Arrow of Vertigo"
+  "item.minecraft.tipped_arrow.effect.vertigo": "Arrow of Vertigo",
+  "item.minecraft.potion.effect.freezing": "Potion of Freezing",
+  "item.minecraft.splash_potion.effect.freezing": "Splash Potion of Freezing",
+  "item.minecraft.lingering_potion.effect.freezing": "Lingering Potion of Freezing",
+  "item.minecraft.tipped_arrow.effect.freezing": "Arrow of Freezing",
+  "subtitles.mixedblessings.effect.freezing": "Freezing sets in"
 }

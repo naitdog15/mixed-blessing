@@ -39,6 +39,12 @@ public final class MixedBlessingsParticles {
         () -> new SimpleParticleType(false)
     );
 
+    // Freezing: snowflake shed by entities under the Freezing effect.
+    public static final RegistryObject<SimpleParticleType> FREEZING = PARTICLES.register(
+        "freezing",
+        () -> new SimpleParticleType(false)
+    );
+
     public static void register(IEventBus bus) {
         PARTICLES.register(bus);
     }
